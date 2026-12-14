@@ -1,6 +1,6 @@
 ## Привет! Меня зовут Анна 👋
 
-**Системный и бизнес-аналитик. Собираю сайты, чат-боты и мини-приложения на вайб-кодинге.**
+**Собираю сайты, чат-боты и мини-приложения на вайб-кодинге.**
 
 <a href="https://t.me/AnnaSkoyreva"><img src="https://img.shields.io/badge/Telegram-@AnnaSkoyreva-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram"></a>
 <a href="mailto:skosyreva.aa@yandex.ru"><img src="https://img.shields.io/badge/Email-skosyreva.aa@yandex.ru-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
